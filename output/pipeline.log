@@ -1,0 +1,9 @@
+2026-12-15 20:39:41,544 | INFO | __main__ | Starting CRM Lifecycle ETL | run_date=2026-11-16
+2026-12-15 20:39:41,553 | INFO | src.extract | EXTRACT counts | leads=259 activities=963 opportunities=99 orders=68 tickets=82
+2026-12-15 20:39:41,590 | INFO | src.clean | CLEAN counts | leads=240 (rej=19, merged=10) activities=942 (rej=21) opps=99 (rej=0) orders=66 (rej=2) tickets=81 (rej=1)
+2026-12-15 20:39:41,595 | INFO | src.score_and_route | ROUTE stages | {'Customer - Active': 10, 'Customer - Churned': 13, 'Customer - Onboarding': 14, 'Customer - Renewal Window': 8, 'Customer - Support Issue': 17, 'Dormant': 10, 'Lost': 18, 'MQL': 29, 'Opportunity': 23, 'SQL': 28, 'Subscriber': 70}
+2026-12-15 20:39:41,595 | INFO | src.score_and_route | ROUTE teams  | {'Account Management': 10, 'Customer Success (Onboarding)': 14, 'Enterprise Sales': 16, 'Inside Sales': 35, 'Marketing Nurture': 99, 'Reactivation': 28, 'Renewals': 8, 'Service': 17, 'Win-back': 13}
+2026-12-15 20:39:41,665 | INFO | src.load | LOAD warehouse | db=C:\Users\jayas\.gemini\antigravity\scratch\crm-lifecycle-etl\output\warehouse.db dim_leads=240 lead_routing=240 snapshots(2026-11-16)=240
+2026-12-15 20:39:41,667 | INFO | src.load | LOAD rejects | path=C:\Users\jayas\.gemini\antigravity\scratch\crm-lifecycle-etl\output\rejects.csv count=43
+2026-12-15 20:39:41,682 | INFO | src.load | LOAD queues | dir=C:\Users\jayas\.gemini\antigravity\scratch\crm-lifecycle-etl\output\queues counts={'Service': 17, 'Win-back': 13, 'Renewals': 8, 'Customer Success (Onboarding)': 14, 'Account Management': 10, 'Enterprise Sales': 16, 'Inside Sales': 35, 'Marketing Nurture': 99, 'Reactivation': 28}
+2026-12-15 20:39:41,682 | INFO | __main__ | Completed CRM Lifecycle ETL successfully.
