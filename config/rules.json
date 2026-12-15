@@ -1,0 +1,31 @@
+{
+  "rule_version": "1.0.0",
+  "activity_weights": {
+    "email_open": 2,
+    "web_visit": 4,
+    "form_submit": 10,
+    "call": 15,
+    "meeting": 25,
+    "demo_request": 30
+  },
+  "thresholds": {
+    "mql_score": 20,
+    "sql_score": 60,
+    "dormant_inactivity_days": 90,
+    "onboarding_window_days": 30,
+    "renewal_window_days": 60,
+    "enterprise_company_size": 500,
+    "enterprise_opp_amount": 50000
+  },
+  "team_files": {
+    "Service": "service.csv",
+    "Win-back": "win_back.csv",
+    "Renewals": "renewals.csv",
+    "Customer Success (Onboarding)": "customer_success_onboarding.csv",
+    "Account Management": "account_management.csv",
+    "Enterprise Sales": "enterprise_sales.csv",
+    "Inside Sales": "inside_sales.csv",
+    "Marketing Nurture": "marketing_nurture.csv",
+    "Reactivation": "reactivation.csv"
+  }
+}
